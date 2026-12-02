@@ -1,0 +1,23 @@
+{
+  "manifestVersion": 1,
+  "id": "lernpause-minigame",
+  "name": "Lernpause Minigame",
+  "author": "student",
+  "repoUrl": "https://github.com/philippgmm/lernpause-minigame",
+  "version": {
+    "major": 0,
+    "minor": 1,
+    "patch": 0
+  },
+  "theme": [],
+  "enableOnMobile": false,
+  "description": "Nach jeweils 10 richtig gewussten Karteikarten (Gut/Leicht) öffnet sich ein kurzes Jump'n'Run für eine Minute.",
+  "requestNative": false,
+  "requiredScopes": [
+    {
+      "type": "All",
+      "level": "Read"
+    }
+  ],
+  "unlisted": true
+}
